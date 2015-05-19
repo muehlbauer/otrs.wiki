@@ -12,11 +12,13 @@ users.
 * All field types (except for textareas/CKE) should look the same when not focused.
 * Single or multi select fields need to take the treeview option into account (use jsTree maybe?).
 * Make sure performance is still good with lots of fields on the same page.
+
 ## Priorities
 1. Multiselect fields
 2. Regular select fields
 3. Simple text input fields
 4. Filters and other things
+
 ## Field types
 ### Simple text input (1st use case)
 Text input fields should get the possibility of autocompletion (configurable). The autocompletion should use
