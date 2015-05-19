@@ -43,6 +43,7 @@ Single select fields should have a reduce-while-typing mechanism and show the se
 selected value can be cleared by using an "x" icon.
 ### Multi select input (3rd use case)
 Multi select fields work like single select fields but should allow for selecting or clearing all elements with one click.
+
 ## Field addons
 ### Filters
 Fields should have the possibility to get filtered by configured values (e.g. for fields which should display
@@ -70,3 +71,6 @@ frontend:
     );
 
 The data should then be made accessible in javascript (JSON data, etc.).
+
+## Mockups
+[![Mockups](https://i.imgur.com/RYuzjOe.png)](http://imgur.com/RYuzjOe)
