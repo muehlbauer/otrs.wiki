@@ -1,3 +1,18 @@
+## Branch
+`input-fields`
+
+## Task list
+### MultiSelect fields
+| Task name | Status | Completion status | Remarks |
+|----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
+| Additional CSS & JS Registration | In Progress |  |  |
+| JS Namespace and initialization | In Progress | 100% | Currently replacing all select multiple fields in the system |
+| Focus handling | In Progress | 75% | Might lose focus now and then for some reason, must investigate |
+| jsTree support | In Progress | 80% | Additional jsTree theme is needed if there is no need for tree like structure |
+| jsTree search | In Progress | 100% | Working OK |
+| Action buttons | Not Started | 0% | Clear search/Select all/Clear all |
+| Selection confirmation | Not Started | 0% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
+
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
 * We want to increase the usability of all input fields and ease the selection process for users.
@@ -34,22 +49,24 @@ Fields should have the possibility to get filtered by configured values (e.g. fo
 possible owners (agents): "Show only agents involved in this ticket", "Show only previous owners", etc.). If a
 field is filterable or not should be configurable by passing parameters to BuildSelection in the relevant
 frontend:
-`$Param{OwnerStrg} = $LayoutObject->BuildSelection(
-    Data => $Param{Users},
-    SelectedID => $Param{UserSelected},
-    Translation => 0,
-    Name => 'OwnerID',
-    PossibleNone => 1,
-    Filterable => 1,
-    Filters => {
-        LastOwners => {
-            Name => 'Last owners',
-            Values => \%HashWithData1,
+
+    $Param{OwnerStrg} = $LayoutObject->BuildSelection(
+        Data => $Param{Users},
+        SelectedID => $Param{UserSelected},
+        Translation => 0,
+        Name => 'OwnerID',
+        PossibleNone => 1,
+        Filterable => 1,
+        Filters => {
+            LastOwners => {
+                Name => 'Last owners',
+                Values => \%HashWithData1,
+            },
+            InvolvedAgents => {
+                Name => 'Involved in this ticket',
+                Values => \%HashWithData2,
+            },
         },
-        InvolvedAgents => {
-            Name => 'Involved in this ticket',
-            Values => \%HashWithData2,
-        },
-    },
-);`
+    );
+
 The data should then be made accessible in javascript (JSON data, etc.).
