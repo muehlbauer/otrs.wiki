@@ -1,0 +1,53 @@
+## Preconditions
+* Input fields (esp. multiselect and select) need a redesign.
+* We want to increase the usability of all input fields and ease the selection process for users.
+The way data is transferred between frontend and backend must not be changed, which means there
+should still be 'regular' html fields in the background when the form is submitted.
+* All changes should happen dynamically using javascript.
+  * Fields which should have the "new style" could use an extra class which the JS could pick up
+on.
+* Accessibility needs to be taken into account (disabled people should also be able to use the fields).
+* The fields should also be usable when only using keyboard (no mouse), which is relevant for power
+users.
+* All field types (except for textareas/CKE) should look the same when not focused.
+* Single or multi select fields need to take the treeview option into account (use jsTree maybe?).
+* Make sure performance is still good with lots of fields on the same page.
+## Priorities
+1. Multiselect fields
+2. Regular select fields
+3. Simple text input fields
+4. Filters and other things
+## Field types
+### Simple text input (1st use case)
+Text input fields should get the possibility of autocompletion (configurable). The autocompletion should use
+the existing mechanisms in OTRS. The data source for the autocompletion should be configurable.
+### Single select input (2nd use case)
+Single select fields should have a reduce-while-typing mechanism and show the selected value as a box. The
+selected value can be cleared by using an "x" icon.
+### Multi select input (3rd use case)
+Multi select fields work like single select fields but should allow for selecting or clearing all elements with one click.
+## Field addons
+### Filters
+Fields should have the possibility to get filtered by configured values (e.g. for fields which should display
+possible owners (agents): "Show only agents involved in this ticket", "Show only previous owners", etc.). If a
+field is filterable or not should be configurable by passing parameters to BuildSelection in the relevant
+frontend:
+`$Param{OwnerStrg} = $LayoutObject->BuildSelection(
+    Data => $Param{Users},
+    SelectedID => $Param{UserSelected},
+    Translation => 0,
+    Name => 'OwnerID',
+    PossibleNone => 1,
+    Filterable => 1,
+    Filters => {
+        LastOwners => {
+            Name => 'Last owners',
+            Values => \%HashWithData1,
+        },
+        InvolvedAgents => {
+            Name => 'Involved in this ticket',
+            Values => \%HashWithData2,
+        },
+    },
+);`
+The data should then be made accessible in javascript (JSON data, etc.).
