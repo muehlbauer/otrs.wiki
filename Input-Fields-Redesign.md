@@ -5,13 +5,14 @@
 ### MultiSelect fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| Additional CSS & JS Registration | In Progress |  |  |
-| JS Namespace and initialization | In Progress | 100% | Currently replacing all select multiple fields in the system |
-| Focus handling | In Progress | 75% | Might lose focus now and then for some reason, must investigate |
-| jsTree support | In Progress | 80% | Additional jsTree theme is needed if there is no need for tree like structure |
-| jsTree search | In Progress | 100% | Working OK |
-| Action buttons | Not Started | 0% | Clear search/Select all/Clear all |
-| Selection confirmation | Not Started | 0% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
+| Additional CSS & JS Registration | In Progress | 100% |  |
+| JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_MultiSelect` class |
+| Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
+| jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
+| jsTree search | In Progress | 75% | Working OK, must implement Clear search button |
+| Action buttons | In Progress | 10% | Investigated layout problem, some experimentation is in order |
+| Selection confirmation | In Progress | 10% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
+| Auto-update | Not Started | 0% | On AJAX changes to original field, possibly new event definition |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
