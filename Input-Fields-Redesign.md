@@ -9,9 +9,9 @@
 | JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_MultiSelect` class |
 | Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
 | jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
-| jsTree search | In Progress | 75% | Working OK, must implement Clear search button |
-| Action buttons | In Progress | 10% | Investigated layout problem, some experimentation is in order |
-| Selection confirmation | In Progress | 10% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
+| jsTree search | In Progress | 100% | Working OK |
+| Action buttons | In Progress | 100% | Added Select all and Clear all actions |
+| Selection display | In Progress | 10% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
 | Auto-update | Not Started | 0% | On AJAX changes to original field, possibly new event definition |
 
 ## Preconditions
