@@ -1,11 +1,14 @@
 ## Branch
 `input-fields`
 
+## Sandbox
+**/index.pl?Action=AgentSandbox**
+
 ## Task list
 ### MultiSelect fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| Additional CSS & JS Registration | In Progress | 100% |  |
+| Additional CSS & JS Registration | In Progress | 100% | Added definitions to `Framework.xml` |
 | JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_MultiSelect` class |
 | Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
 | jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
