@@ -13,8 +13,8 @@
 | Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
 | jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
 | jsTree search | In Progress | 100% | Working OK |
-| Action buttons | In Progress | 100% | Added Select all and Clear all actions |
-| Selection display | In Progress | 10% | Not sure how to do it yet, most definitely will need to refactor the search field (container will be needed) |
+| Action buttons | In Progress | 75% | Added Select all and Clear all actions |
+| Selection display | In Progress | 100% | Added container for search field and reorder logic, will revise Action buttons now to use same positioning scheme |
 | Auto-update | Not Started | 0% | On AJAX changes to original field, possibly new event definition |
 
 ## Preconditions
