@@ -5,7 +5,7 @@
 **/index.pl?Action=AgentSandbox**
 
 ## Task list
-### MultiSelect fields
+### Multi Select & Single Select fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Additional CSS & JS Registration | In Progress | 100% | Added definitions to `Framework.xml` |
@@ -13,8 +13,9 @@
 | Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
 | jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
 | jsTree search | In Progress | 100% | Working OK |
-| Action buttons | In Progress | 75% | Added Select all and Clear all actions |
-| Selection display | In Progress | 100% | Added container for search field and reorder logic, will revise Action buttons now to use same positioning scheme |
+| Action buttons | In Progress | 75% | Added Select all and Clear all actions, will revise positioning scheme |
+| Selection display | In Progress | 100% | Added container for search field and reorder logic |
+| Merge Multi/Single Selects | In Progress | 100% | Attempt to do them with same code |
 | Auto-update | Not Started | 0% | On AJAX changes to original field, possibly new event definition |
 
 ## Preconditions
