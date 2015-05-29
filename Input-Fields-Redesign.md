@@ -11,12 +11,14 @@
 | Additional CSS & JS Registration | In Progress | 100% | Added definitions to `Framework.xml` |
 | JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_MultiSelect` class |
 | Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
-| jsTree support | In Progress | 100% | Two jsTree themes depending whether tree view option is enabled or not |
-| jsTree search | In Progress | 100% | Working OK |
-| Action buttons | In Progress | 75% | Added Select all and Clear all actions, will revise positioning scheme |
+| jsTree support | In Progress | 100% | Integrated jsTree themes in core CSS stylesheet |
+| jsTree search | In Progress | 100% | Fixed empty search |
+| Action buttons | In Progress | 100% | Revised positioning scheme to absolute |
 | Selection display | In Progress | 100% | Added container for search field and reorder logic |
-| Merge Multi/Single Selects | In Progress | 100% | Attempt to do them with same code |
-| Auto-update | Not Started | 0% | On AJAX changes to original field, possibly new event definition |
+| Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple`attribute |
+| Auto-update | In Progress | 100% | Added `onchange` event trigger in Core.AJAX class; fields are refreshed when changed |
+| Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape |
+| Accessbility | Not Started | 0% |  |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
