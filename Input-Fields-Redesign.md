@@ -18,6 +18,7 @@
 | Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple`attribute |
 | Auto-update | In Progress | 100% | Added `onchange` event trigger in Core.AJAX class; fields are refreshed when changed |
 | Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape |
+| jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
 | Accessbility | Not Started | 0% |  |
 
 ## Preconditions
