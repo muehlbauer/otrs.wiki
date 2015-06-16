@@ -9,17 +9,27 @@
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Additional CSS & JS Registration | In Progress | 100% | Added definitions to `Framework.xml` |
-| JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_MultiSelect` class |
-| Focus handling | In Progress | 100% | Solved focus lost with overriding `mousedown` event |
+| JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_Select` class |
+| Focus handling | In Progress | 100% | New handling method via focus trancking |
 | jsTree support | In Progress | 100% | Integrated jsTree themes in core CSS stylesheet |
 | jsTree search | In Progress | 100% | Fixed empty search |
 | Action buttons | In Progress | 100% | Revised positioning scheme to absolute |
 | Selection display | In Progress | 100% | Added container for search field and reorder logic |
-| Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple`attribute |
-| Auto-update | In Progress | 100% | Added `onchange` event trigger in Core.AJAX class; fields are refreshed when changed |
-| Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape |
+| Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple` attribute |
+| Auto-update | In Progress | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
+| Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape/ctrl+a/ctrl+d |
 | jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
-| Accessbility | Not Started | 0% |  |
+| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible enough |
+
+### Autocomplete fields
+| Task name | Status | Completion status | Remarks |
+|----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
+| Sandbox sample data | In Progress | 100% | Added some English pangrams |
+| Autocomplete logic | In Progress | 100% | Using core autocomplete library, will probably revise the decision soon |
+| Styles | Not Started | 0% |  |
+| Focus handling | Not Started | 0% |  |
+| Mouse handling | Not Started | 0% |  |
+| Keyboard handling | Not Started | 0% |  |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
