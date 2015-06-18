@@ -19,17 +19,18 @@
 | Auto-update | In Progress | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
 | Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape/ctrl+a/ctrl+d |
 | jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
-| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible enough |
+| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
 
 ### Autocomplete fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Sandbox sample data | In Progress | 100% | Added some English pangrams |
-| Autocomplete logic | In Progress | 100% | Using core autocomplete library, will probably revise the decision soon |
-| Styles | Not Started | 0% |  |
-| Focus handling | Not Started | 0% |  |
-| Mouse handling | Not Started | 0% |  |
-| Keyboard handling | Not Started | 0% |  |
+| Autocomplete logic | In Progress | 100% | Using jsTree now, albeit without nesting; benefit: same behavior as other fields |
+| AJAX call for data | In Progress | 100% | Using AJAX to populate jsTree, aborting already started requests if user types to fast |
+| Styles | In Progress | 100% | Added style for loading animation, fixed an error in CSS |
+| Focus handling | In Progress | 100% | Same approach to focus tracking as before |
+| Mouse handling | In Progress | 100% | Closing list upon selection |
+| Keyboard handling | In Progress | 100% | Downward arrow/Space shortcuts |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
