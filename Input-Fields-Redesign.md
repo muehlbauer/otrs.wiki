@@ -17,7 +17,7 @@
 | Selection display | In Progress | 100% | Selection string when no boxes could be displayed, minimum width |
 | Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple` attribute |
 | Auto-update | In Progress | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
-| Keyboard shortcuts | In Progress | 100% | Ctrl+F for filters |
+| Keyboard shortcuts | In Progress | 100% | Ctrl+F for filters list |
 | jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
 | Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
 
@@ -32,6 +32,7 @@
 | Mouse handling | In Progress | 100% | Closing list upon selection |
 | Keyboard handling | In Progress | 100% | Downward arrow/Space shortcuts |
 | Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements |
+| Layout object method | In Progress | 100% | Generates HTML needed for autocomplete field |
 
 ### Filters
 | Task name | Status | Completion status | Remarks |
