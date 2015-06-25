@@ -14,10 +14,10 @@
 | jsTree support | In Progress | 100% | Integrated jsTree themes in core CSS stylesheet |
 | jsTree search | In Progress | 100% | Fixed empty search |
 | Action buttons | In Progress | 100% | Revised positioning scheme to absolute |
-| Selection display | In Progress | 100% | Added container for search field and reorder logic |
+| Selection display | In Progress | 100% | Selection string when no boxes could be displayed, minimum width |
 | Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple` attribute |
 | Auto-update | In Progress | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
-| Keyboard shortcuts | In Progress | 100% | Handling tree selection via arrow keys/space/return/escape/ctrl+a/ctrl+d |
+| Keyboard shortcuts | In Progress | 100% | Ctrl+F for filters |
 | jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
 | Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
 
@@ -31,6 +31,14 @@
 | Focus handling | In Progress | 100% | Same approach to focus tracking as before |
 | Mouse handling | In Progress | 100% | Closing list upon selection |
 | Keyboard handling | In Progress | 100% | Downward arrow/Space shortcuts |
+| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements |
+
+### Filters
+| Task name | Status | Completion status | Remarks |
+|----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
+| Filter icon | In Progress | 100% | Always visible, offset for other elements |
+| Filter list | In Progress | 100% | Visible on click, hidden on blur; exclusive checkboxes for individual filters |
+| Data switch | In Progress | 100% | Switching data in original field to filters, and back to original |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
