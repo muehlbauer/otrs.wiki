@@ -20,6 +20,8 @@
 | Keyboard shortcuts | In Progress | 100% | Ctrl+F for filters list |
 | jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
 | Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
+| Validation | In Progress | 100% | Added error display and handling, new type for error tooltips (above the field) |
+| Disabled Field State | In Progress | 100% | If no selection possible, field is disabled, with dash (-) in it |
 
 ### Autocomplete fields
 | Task name | Status | Completion status | Remarks |
@@ -39,7 +41,13 @@
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Filter icon | In Progress | 100% | Always visible, offset for other elements |
 | Filter list | In Progress | 100% | Visible on click, hidden on blur; exclusive checkboxes for individual filters |
-| Data switch | In Progress | 100% | Switching data in original field to filters, and back to original |
+| Data switch | In Progress | 100% | Switching data in original field to filters, and back to original, currently preserving only selection on original data, could expand to preserve current selection across switching |
+
+### Integration
+| Task name | Status | Completion status | Remarks |
+|----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
+| AgentTicketPhone | In Progress | 100% | All selection fields, except date picker; Working form validation |
+| AgentTicketActionCommon | In Progress | 100% | Filterable Owner field; Inform Agent block, merged two fields into one filterable field (must be turned on in SysConfig: InvolvedAgent & InformAgent |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
