@@ -5,46 +5,46 @@
 ### Multi Select & Single Select fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| Additional CSS & JS Registration | In Progress | 100% | Added definitions to `Framework.xml` |
-| JS Namespace and initialization | In Progress | 100% | Currently replacing all select fields with `InputField_Select` class |
-| Focus handling | In Progress | 100% | New handling method via focus tracking |
-| jsTree support | In Progress | 100% | Integrated jsTree themes in core CSS stylesheet |
-| jsTree search | In Progress | 100% | Fixed empty search |
-| Toolbar buttons | In Progress | 100% | New approach for action placement |
-| Selection display | In Progress | 100% | Selection string when no boxes could be displayed, minimum width |
-| Merge Multi/Single Selects | In Progress | 100% | Same code responsible for both fields, based on `multiple` attribute |
-| Auto-update | In Progress | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
-| Keyboard shortcuts | In Progress | 100% | Ctrl+F for filters list |
-| jsTree update | In Progress | 100% | Ported successfully, mostly same behavior as before |
-| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
-| Validation | In Progress | 100% | Added error display and handling, new type for error tooltips (above the field) |
-| Disabled Field State | In Progress | 100% | If no selection possible, field is disabled, with dash (-) in it |
+| Additional CSS & JS Registration | Merged | 100% | Added definitions to `Framework.xml` |
+| JS Namespace and initialization | In Progress | 100% | Added Activate/Deactivate methods with Context argument |
+| Focus handling | In Progress| 100% | Tweaked Shift+Tab focus behavior |
+| jsTree support | Merged | 100% | Integrated jsTree themes in core CSS stylesheet |
+| jsTree search | Merged | 100% | Fixed empty search |
+| Toolbar buttons | Merged | 100% | New approach for action placement |
+| Selection display | Merged | 100% | Selection string when no boxes could be displayed, minimum width |
+| Merge Multi/Single Selects | Merged | 100% | Same code responsible for both fields, based on `multiple` attribute |
+| Auto-update | Merged | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
+| Keyboard shortcuts | In Progress | 100% | Tweaked Enter behavior for multi select fields |
+| jsTree update | Merged | 100% | Ported successfully, mostly same behavior as before |
+| Accessbility | Merged | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
+| Validation | Merged | 100% | Added error display and handling, new type for error tooltips (above the field) |
+| Disabled Field State | Merged | 100% | If no selection possible, field is disabled, with dash (-) in it |
 
 ### Autocomplete fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| Autocomplete logic | In Progress | 100% | Using jsTree now, albeit without nesting; benefit: same behavior as other fields |
-| AJAX call for data | In Progress | 100% | Using AJAX to populate jsTree, aborting already started requests if user types to fast |
-| Styles | In Progress | 100% | Added style for loading animation, fixed an error in CSS |
-| Focus handling | In Progress | 100% | Same approach to focus tracking as before |
-| Mouse handling | In Progress | 100% | Closing list upon selection |
-| Keyboard handling | In Progress | 100% | Downward arrow/Space shortcuts |
-| Accessbility | In Progress | 100% | Added ARIA attributes on all custom elements |
-| Layout object method | In Progress | 100% | Generates HTML needed for autocomplete field |
+| Autocomplete logic | Merged | 100% | Using jsTree now, albeit without nesting; benefit: same behavior as other fields |
+| AJAX call for data | Merged | 100% | Using AJAX to populate jsTree, aborting already started requests if user types to fast |
+| Styles | Merged | 100% | Added style for loading animation, fixed an error in CSS |
+| Focus handling | Merged | 100% | Same approach to focus tracking as before |
+| Mouse handling | Merged | 100% | Closing list upon selection |
+| Keyboard handling | Merged | 100% | Downward arrow/Space shortcuts |
+| Accessbility | Merged | 100% | Added ARIA attributes on all custom elements |
+| Layout object method | Merged | 100% | Generates HTML needed for autocomplete field |
 
 ### Filters
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| Filter action | In Progress | 100% | Moved to new toolbar |
-| Filter list | In Progress | 100% | Visible only on click |
-| Data switch | In Progress | 100% | Selection is preserved when filters are switched; Filters now handle AJAX refreshes correctly |
+| Filter action | Merged | 100% | Moved to new toolbar |
+| Filter list | Merged | 100% | Visible only on click |
+| Data switch | Merged | 100% | Selection is preserved when filters are switched; Filters now handle AJAX refreshes correctly |
 
 ### Integration
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
-| AgentTicketPhone | In Progress | 100% | All selection fields, except date picker; Working form validation |
-| AgentTicketActionCommon | In Progress | 100% | Inform Agent block split back to two fields |
-| AgentTicketEmail | In Progress | 100% | All selection fields, except date picker |
+| AgentTicketPhone | Merged | 100% | All selection fields, except date picker; Working form validation |
+| AgentTicketActionCommon | Merged | 100% | Inform Agent block split back to two fields |
+| AgentTicketEmail | Merged | 100% | All selection fields, except date picker |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
