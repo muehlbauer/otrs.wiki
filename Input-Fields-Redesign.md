@@ -1,20 +1,27 @@
 ## Branch
 `input-fields`
 
+## Sandbox page
+[Kernel/Config/Files/Sandbox.pm](https://gist.github.com/dvuckovic/491cc9b19c66679439ed)
+
+[Kernel/Modules/AgentSandbox.tt](https://gist.github.com/dvuckovic/36ac45f0e65f8ccf00c2)
+
+[Kernel/Output/HTML/Templates/Standard/AgentSandbox.tt](https://gist.github.com/dvuckovic/bcb1c66699fc04cf28d8)
+
 ## Task list
 ### Multi Select & Single Select fields
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Additional CSS & JS Registration | Merged | 100% | Added definitions to `Framework.xml` |
-| JS Namespace and initialization | In Progress | 100% | Added Activate/Deactivate methods with Context argument |
-| Focus handling | In Progress| 100% | Tweaked Shift+Tab focus behavior |
+| JS Namespace and initialization | Merged | 100% | Added Activate/Deactivate methods with Context argument |
+| Focus handling | Merged | 100% | Tweaked Shift+Tab focus behavior |
 | jsTree support | Merged | 100% | Integrated jsTree themes in core CSS stylesheet |
 | jsTree search | Merged | 100% | Fixed empty search |
 | Toolbar buttons | Merged | 100% | New approach for action placement |
 | Selection display | Merged | 100% | Selection string when no boxes could be displayed, minimum width |
 | Merge Multi/Single Selects | Merged | 100% | Same code responsible for both fields, based on `multiple` attribute |
 | Auto-update | Merged | 100% | Added custom `redraw` event trigger in Core.AJAX class; fields are refreshed when changed |
-| Keyboard shortcuts | In Progress | 100% | Tweaked Enter behavior for multi select fields |
+| Keyboard shortcuts | Merged | 100% | Tweaked Enter behavior for multi select fields |
 | jsTree update | Merged | 100% | Ported successfully, mostly same behavior as before |
 | Accessbility | Merged | 100% | Added ARIA attributes on all custom elements, fixed tab handling, jsTree already accessible |
 | Validation | Merged | 100% | Added error display and handling, new type for error tooltips (above the field) |
@@ -36,7 +43,7 @@
 | Task name | Status | Completion status | Remarks |
 |----------------------------------|-------------|-------------------|--------------------------------------------------------------------------------------------------------------|
 | Filter action | Merged | 100% | Moved to new toolbar |
-| Filter list | Merged | 100% | Visible only on click |
+| Filter list | In Progress | 100% | Parameter to expand the list during field initialization |
 | Data switch | Merged | 100% | Selection is preserved when filters are switched; Filters now handle AJAX refreshes correctly |
 
 ### Integration
@@ -45,6 +52,7 @@
 | AgentTicketPhone | Merged | 100% | All selection fields, except date picker; Working form validation |
 | AgentTicketActionCommon | Merged | 100% | Inform Agent block split back to two fields |
 | AgentTicketEmail | Merged | 100% | All selection fields, except date picker |
+| AgentTicketEmailOutbound | Merged | 100% | All selection fields, except date picker |
 
 ## Preconditions
 * Input fields (esp. multiselect and select) need a redesign.
